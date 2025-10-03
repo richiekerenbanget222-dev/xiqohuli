@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pesan Komik - KomikKu</title>
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <header>
+    <h1>Formulir Pemesanan</h1>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="list_barang.html">Daftar Komik</a>
+      <a href="order.html">Pesan Komik</a>
+    </nav>
+  </header>
+  <main>
+    <form action="#" method="post" class="form-order">
+      <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" name="nama" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="komik">Pilih Komik:</label>
+      <select id="komik" name="komik">
+        <option value="one_piece">One Piece Vol. 101</option>
+        <option value="naruto">Naruto Vol. 72</option>
+        <option value="aot">Attack on Titan Vol. 34</option>
+      </select>
+
+      <label for="jumlah">Jumlah:</label>
+      <input type="number" id="jumlah" name="jumlah" min="1" value="1">
+
+      <label for="alamat">Alamat Pengiriman:</label>
+      <textarea id="alamat" name="alamat" rows="4"></textarea>
+
+      <button type="submit">Kirim Pesanan</button>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2025 KomikKu</p>
+  </footer>
+</body>
+</html>
